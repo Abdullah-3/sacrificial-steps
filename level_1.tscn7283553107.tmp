@@ -1,0 +1,310 @@
+[gd_scene load_steps=20 format=4 uid="uid://qdcnm6vjdywk"]
+
+[ext_resource type="Texture2D" uid="uid://dn44t3fbipm32" path="res://BG Image.png" id="1_3hls8"]
+[ext_resource type="Texture2D" uid="uid://cw20yrbr76agp" path="res://Terrain (32x32).png" id="2_hbghi"]
+[ext_resource type="PackedScene" uid="uid://dfy6uur5a1ws1" path="res://character.tscn" id="3_hn12h"]
+[ext_resource type="PackedScene" uid="uid://cugvqi4pedsh5" path="res://health.tscn" id="4_ihfcg"]
+[ext_resource type="Script" uid="uid://b1r2gqclq86or" path="res://gamemanager.gd" id="5_rka8t"]
+[ext_resource type="Texture2D" uid="uid://b15hmxe86604x" path="res://Flag/Flag 01.png" id="6_ubhxj"]
+[ext_resource type="Texture2D" uid="uid://c3jk2hgtob8fo" path="res://Flag/Flag 02.png" id="7_65or1"]
+[ext_resource type="Texture2D" uid="uid://bk1b276e8pakg" path="res://Flag/Flag 03.png" id="8_lhbbi"]
+[ext_resource type="Texture2D" uid="uid://b1625a2j0770j" path="res://Flag/Flag 04.png" id="9_gjkv5"]
+[ext_resource type="Texture2D" uid="uid://bf2e3aegspk14" path="res://Flag/Flag 05.png" id="10_00ld1"]
+[ext_resource type="Texture2D" uid="uid://bxfj2q6vbth6c" path="res://Flag/Flag 06.png" id="11_3qmij"]
+[ext_resource type="Texture2D" uid="uid://2ptgansstd0m" path="res://Flag/Flag 07.png" id="12_kb5eu"]
+[ext_resource type="Texture2D" uid="uid://c2pv777udamty" path="res://Flag/Flag 08.png" id="13_lfy8a"]
+[ext_resource type="Texture2D" uid="uid://b3xhgfi7vqqmi" path="res://Flag/Flag 09.png" id="14_ethxx"]
+[ext_resource type="Texture2D" uid="uid://b5uayxl21bx1d" path="res://Flag/Platform.png" id="15_3o2xh"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hn12h"]
+texture = ExtResource("2_hbghi")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+15:0/0 = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/bottom_right_corner = 0
+0:1/0/terrains_peering_bit/bottom_side = 0
+0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/terrains_peering_bit/top_right_corner = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0/terrains_peering_bit/right_side = 0
+1:1/0/terrains_peering_bit/bottom_right_corner = 0
+1:1/0/terrains_peering_bit/bottom_side = 0
+1:1/0/terrains_peering_bit/bottom_left_corner = 0
+1:1/0/terrains_peering_bit/left_side = 0
+1:1/0/terrains_peering_bit/top_left_corner = 0
+1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/terrains_peering_bit/top_right_corner = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/bottom_left_corner = 0
+2:1/0/terrains_peering_bit/left_side = 0
+2:1/0/terrains_peering_bit/top_left_corner = 0
+2:1/0/terrains_peering_bit/top_side = 0
+4:1/0 = 0
+4:1/0/terrain_set = 0
+4:1/0/terrain = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:1/0/terrains_peering_bit/bottom_side = 0
+4:1/0/terrains_peering_bit/top_side = 0
+6:1/0 = 0
+7:1/0 = 0
+7:1/0/terrain_set = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0/terrains_peering_bit/right_side = 0
+0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/terrains_peering_bit/top_right_corner = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:2/0/terrains_peering_bit/right_side = 0
+1:2/0/terrains_peering_bit/left_side = 0
+1:2/0/terrains_peering_bit/top_left_corner = 0
+1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/terrains_peering_bit/top_right_corner = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0/terrains_peering_bit/left_side = 0
+2:2/0/terrains_peering_bit/top_left_corner = 0
+2:2/0/terrains_peering_bit/top_side = 0
+4:2/0 = 0
+4:2/0/terrain_set = 0
+4:2/0/terrain = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:2/0/terrains_peering_bit/top_side = 0
+6:3/0 = 0
+6:3/0/terrain_set = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+15:3/0 = 0
+15:3/0/terrain_set = 0
+15:3/0/terrain = 0
+15:3/0/terrains_peering_bit/right_side = 0
+15:3/0/terrains_peering_bit/bottom_right_corner = 0
+16:3/0 = 0
+0:4/0 = 0
+0:4/0/terrain_set = 0
+0:4/0/terrain = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:4/0/physics_layer_0/polygon_0/one_way = true
+0:4/0/terrains_peering_bit/right_side = 0
+1:4/0 = 0
+1:4/0/terrain_set = 0
+1:4/0/terrain = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:4/0/physics_layer_0/polygon_0/one_way = true
+1:4/0/terrains_peering_bit/right_side = 0
+1:4/0/terrains_peering_bit/left_side = 0
+2:4/0 = 0
+2:4/0/terrain_set = 0
+2:4/0/terrain = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:4/0/physics_layer_0/polygon_0/one_way = true
+2:4/0/terrains_peering_bit/left_side = 0
+4:4/0 = 0
+6:4/0 = 0
+6:4/0/terrain_set = 0
+7:4/0 = 0
+9:4/0 = 0
+9:4/0/terrain_set = 0
+10:4/0 = 0
+10:4/0/terrain_set = 0
+12:4/0 = 0
+13:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ihfcg"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/1 = SubResource("TileSetAtlasSource_hn12h")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_duihb"]
+size = Vector2(42, 103)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b6mmh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ubhxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_65or1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lhbbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gjkv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_00ld1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3qmij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kb5eu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_lfy8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ethxx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 11.0
+}]
+
+[node name="level1" type="Node"]
+
+[node name="gamemanager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("5_rka8t")
+
+[node name="game objects" type="Node" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="game objects"]
+texture_filter = 1
+offset_left = -5865.0
+offset_top = -316.0
+offset_right = 7792.0
+offset_bottom = 1133.0
+texture = ExtResource("1_3hls8")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="game objects"]
+texture_filter = 1
+position = Vector2(1, 0)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAAEAAkAAQABAAIAAAAEAAgAAQABAAEAAAAEAAcAAQACAAAAAAADAAkAAQABAAIAAAADAAgAAQABAAEAAAADAAcAAQABAAAAAAACAAkAAQABAAIAAAACAAgAAQABAAEAAAACAAcAAQABAAAAAAABAAkAAQABAAIAAAABAAgAAQABAAEAAAABAAcAAQABAAAAAAAAAAkAAQABAAEAAAAAAAgAAQABAAEAAAAAAAcAAQABAAEAAAD//wkAAQABAAEAAAD//wgAAQABAAEAAAD//wcAAQABAAEAAAAAAA0AAQACAAIAAAAAAAwAAQACAAEAAAAAAAsAAQACAAEAAAAAAAoAAQACAAEAAAAAAAYAAQABAAEAAAD//w0AAQABAAIAAAD//wwAAQABAAEAAAD//wsAAQABAAEAAAD//woAAQABAAEAAAD//wYAAQABAAEAAAD+/w0AAQABAAIAAAD+/wwAAQABAAEAAAD+/wsAAQABAAEAAAD+/woAAQABAAEAAAD+/wkAAQABAAEAAAD+/wgAAQABAAEAAAD+/wcAAQABAAEAAAD+/wYAAQABAAEAAAD9/w0AAQABAAIAAAD9/wwAAQABAAEAAAD9/wsAAQABAAEAAAD9/woAAQABAAEAAAD9/wkAAQABAAEAAAD9/wgAAQABAAEAAAD9/wcAAQABAAEAAAD9/wYAAQABAAEAAAD8/w0AAQABAAIAAAD8/wwAAQABAAEAAAD8/wsAAQABAAEAAAD8/woAAQABAAEAAAD8/wkAAQABAAEAAAD8/wgAAQABAAEAAAD8/wcAAQABAAEAAAD8/wYAAQABAAEAAAD7/w0AAQABAAIAAAD7/wwAAQABAAEAAAD7/wsAAQABAAEAAAD7/woAAQABAAEAAAD7/wkAAQABAAEAAAD7/wgAAQABAAEAAAD7/wcAAQABAAEAAAD7/wYAAQABAAEAAAD6/w0AAQABAAIAAAD6/wwAAQABAAEAAAD6/wsAAQABAAEAAAD6/woAAQABAAEAAAD6/wkAAQABAAEAAAD6/wgAAQABAAEAAAD6/wcAAQABAAEAAAD6/wYAAQABAAEAAAD5/w0AAQABAAIAAAD5/wwAAQABAAEAAAD5/wsAAQABAAEAAAD5/woAAQABAAEAAAD5/wkAAQABAAEAAAD5/wgAAQABAAEAAAD5/wcAAQABAAEAAAD5/wYAAQABAAEAAAD4/w0AAQAAAAIAAAD4/wwAAQAAAAEAAAD4/wsAAQAAAAEAAAD4/woAAQAAAAEAAAD4/wkAAQAAAAEAAAD4/wgAAQAAAAEAAAD4/wcAAQAAAAEAAAD4/wYAAQAAAAEAAAAJAAsAAQACAAIAAAAJAAoAAQACAAEAAAAJAAkAAQABAAEAAAAJAAgAAQABAAAAAAAIAAsAAQABAAIAAAAIAAoAAQABAAEAAAAIAAkAAQABAAEAAAAIAAgAAQABAAAAAAAHAAsAAQABAAIAAAAHAAoAAQABAAEAAAAHAAkAAQABAAEAAAAHAAgAAQABAAAAAAAGAAsAAQABAAIAAAAGAAoAAQABAAEAAAAGAAkAAQABAAEAAAAGAAgAAQABAAAAAAAFAAsAAQAAAAIAAAAFAAoAAQAAAAEAAAAFAAkAAQABAAEAAAAFAAgAAQABAAAAAAARAAkAAQACAAIAAAARAAgAAQACAAAAAAAQAAkAAQABAAIAAAAQAAgAAQABAAAAAAAPAAkAAQABAAIAAAAPAAgAAQABAAAAAAAOAAkAAQABAAIAAAAOAAgAAQABAAAAAAANAAkAAQABAAIAAAANAAgAAQABAAAAAAAMAAkAAQABAAIAAAAMAAgAAQABAAAAAAALAAkAAQABAAIAAAALAAgAAQABAAAAAAAKAAkAAQABAAIAAAAKAAgAAQABAAAAAAAXAAkAAQACAAIAAAAXAAgAAQACAAAAAAAWAAkAAQABAAIAAAAWAAgAAQABAAAAAAAVAAkAAQABAAIAAAAVAAgAAQABAAAAAAAUAAkAAQABAAIAAAAUAAgAAQABAAAAAAATAAkAAQAAAAIAAAATAAgAAQAAAAAAAAAAAAUAAQABAAEAAAAAAAQAAQABAAEAAAAAAAMAAQABAAEAAAAAAAIAAQABAAEAAAAAAAEAAQABAAEAAAAAAAAAAQABAAAAAAD//wUAAQABAAEAAAD//wQAAQABAAEAAAD//wMAAQABAAEAAAD//wIAAQABAAEAAAD//wEAAQABAAEAAAD//wAAAQABAAAAAAD+/wUAAQABAAEAAAD+/wQAAQABAAEAAAD+/wMAAQABAAEAAAD+/wIAAQABAAEAAAD+/wEAAQABAAEAAAD+/wAAAQABAAAAAAD9/wUAAQABAAEAAAD9/wQAAQABAAEAAAD9/wMAAQABAAEAAAD9/wIAAQABAAEAAAD9/wEAAQABAAEAAAD9/wAAAQABAAAAAAD8/wUAAQABAAEAAAD8/wQAAQABAAEAAAD8/wMAAQABAAEAAAD8/wIAAQABAAEAAAD8/wEAAQABAAEAAAD8/wAAAQABAAAAAAD7/wUAAQABAAEAAAD7/wQAAQABAAEAAAD7/wMAAQABAAEAAAD7/wIAAQABAAEAAAD7/wEAAQABAAEAAAD7/wAAAQABAAAAAAD6/wUAAQABAAEAAAD6/wQAAQABAAEAAAD6/wMAAQABAAEAAAD6/wIAAQABAAEAAAD6/wEAAQABAAEAAAD6/wAAAQABAAAAAAD5/wUAAQABAAEAAAD5/wQAAQABAAEAAAD5/wMAAQABAAEAAAD5/wIAAQABAAEAAAD5/wEAAQABAAEAAAD5/wAAAQABAAAAAAD4/wUAAQAAAAEAAAD4/wQAAQAAAAEAAAD4/wMAAQAAAAEAAAD4/wIAAQAAAAEAAAD4/wEAAQAAAAEAAAD4/wAAAQAAAAAAAAARAAYAAQACAAQAAAAQAAYAAQABAAQAAAAPAAYAAQABAAQAAAAOAAYAAQABAAQAAAANAAYAAQABAAQAAAAMAAYAAQABAAQAAAALAAYAAQABAAQAAAAKAAYAAQABAAQAAAAJAAYAAQABAAQAAAAIAAYAAQAAAAQAAAAfAAsAAQACAAIAAAAfAAoAAQACAAEAAAAfAAkAAQACAAAAAAAeAAsAAQABAAIAAAAeAAoAAQABAAEAAAAeAAkAAQABAAAAAAAdAAsAAQABAAIAAAAdAAoAAQABAAEAAAAdAAkAAQABAAAAAAAcAAsAAQABAAIAAAAcAAoAAQABAAEAAAAcAAkAAQABAAAAAAAbAAsAAQAAAAIAAAAbAAoAAQAAAAEAAAAbAAkAAQAAAAAAAAAmAAgAAQACAAIAAAAmAAcAAQACAAAAAAAlAAgAAQABAAIAAAAlAAcAAQABAAAAAAAkAAgAAQABAAIAAAAkAAcAAQABAAAAAAAjAAgAAQABAAIAAAAjAAcAAQABAAAAAAAiAAgAAQABAAIAAAAiAAcAAQABAAAAAAAhAAgAAQAAAAIAAAAhAAcAAQAAAAAAAAAuAAoAAQACAAIAAAAuAAkAAQACAAEAAAAuAAgAAQACAAAAAAAtAAoAAQABAAIAAAAtAAkAAQABAAEAAAAtAAgAAQABAAAAAAAsAAoAAQABAAIAAAAsAAkAAQABAAEAAAAsAAgAAQABAAAAAAArAAoAAQABAAIAAAArAAkAAQABAAEAAAArAAgAAQABAAAAAAAqAAoAAQAAAAIAAAAqAAkAAQAAAAEAAAAqAAgAAQAAAAAAAAA1AAcAAQACAAQAAAA0AAcAAQABAAQAAAAzAAcAAQABAAQAAAAyAAcAAQABAAQAAAAxAAcAAQABAAQAAAAwAAcAAQAAAAQAAAA6AAkAAQACAAIAAAA6AAgAAQACAAAAAAA5AAkAAQABAAIAAAA5AAgAAQABAAAAAAA4AAkAAQABAAIAAAA4AAgAAQABAAAAAAA3AAkAAQAAAAIAAAA3AAgAAQAAAAAAAABDAAoAAQACAAIAAABDAAkAAQABAAEAAABDAAgAAQABAAEAAABCAAoAAQABAAIAAABCAAkAAQABAAEAAABCAAgAAQABAAAAAABBAAoAAQABAAIAAABBAAkAAQABAAEAAABBAAgAAQABAAAAAABAAAoAAQABAAIAAABAAAkAAQABAAEAAABAAAgAAQABAAAAAAA/AAoAAQAAAAIAAAA/AAkAAQAAAAEAAAA/AAgAAQAAAAAAAABGAAkAAQACAAIAAABGAAgAAQACAAEAAABGAAcAAQACAAEAAABFAAkAAQABAAIAAABFAAgAAQABAAEAAABFAAcAAQABAAEAAABEAAkAAQABAAIAAABEAAgAAQABAAEAAABEAAcAAQABAAAAAABDAAcAAQAAAAAAAABGAAYAAQACAAEAAABGAAUAAQACAAAAAABFAAYAAQAAAAEAAABFAAUAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_ihfcg")
+
+[node name="Character" parent="game objects" instance=ExtResource("3_hn12h")]
+position = Vector2(119, 336)
+
+[node name="Camera2D" type="Camera2D" parent="game objects/Character"]
+position_smoothing_enabled = true
+
+[node name="point" type="Node" parent="game objects"]
+
+[node name="health" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(459.99997, 479)
+
+[node name="health2" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(531, 354)
+
+[node name="health3" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(1121, 347)
+rotation = 0.046428557
+
+[node name="health4" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(1385, 454)
+
+[node name="health5" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(1906, 527)
+
+[node name="health6" parent="game objects/point" instance=ExtResource("4_ihfcg")]
+position = Vector2(2231, 417)
+
+[node name="finish" type="Area2D" parent="game objects"]
+position = Vector2(4504.0005, 186.00002)
+scale = Vector2(1.875, 1.875)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="game objects/finish"]
+position = Vector2(-10, 19.5)
+shape = SubResource("RectangleShape2D_duihb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="game objects/finish"]
+texture_filter = 1
+position = Vector2(3, 16.5)
+sprite_frames = SubResource("SpriteFrames_b6mmh")
+autoplay = "default"
+frame_progress = 0.1670882
+
+[node name="Platform" type="Sprite2D" parent="game objects/finish"]
+texture_filter = 1
+position = Vector2(-11, 64)
+texture = ExtResource("15_3o2xh")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+offset_left = 21.0
+offset_top = 10.0
+offset_right = 232.0
+offset_bottom = 69.0
+
+[node name="Health" type="Label" parent="UI/Panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 37
+text = "Health : 50"
+horizontal_alignment = 1
+vertical_alignment = 1

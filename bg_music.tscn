@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpv2i7jm1u42n"]
+
+[ext_resource type="AudioStream" uid="uid://novuc7u1t1uf" path="res://sounds/Prototank 1 - Game Jam! - SoundLoadMate.com.mp3" id="1_p1osb"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_p1osb")
+autoplay = true
